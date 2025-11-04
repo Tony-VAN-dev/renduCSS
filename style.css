@@ -6,23 +6,69 @@ body
 header
 {
     background-image: url("img/image-header.png");
+    background-size:cover;
+    background-repeat:no-repeat;
+    width:100vh;
+    padding:50px 50px 0px 50px;
+
+    h1{
+    color:white;
+    font-size:40px;
+    }
+    h2{
+    color:white;
+    }
+    a{
+    color:white;
+}
 }
 
 main{
     background-image:url("img/section-img.png")
 }
 
-nav{
-    width:auto;
-    height:100px;
-    display:inline;
+/* NAV */
+
+
+
+nav {
+
+    img
+    {
+    width:15%;
+    }
+    ul
+    {
+        margin:0px;
+        padding:0px;
+        display:inline;
+        float:right;
+    }
+    ul li
+    {
+        color:white;
+        display:inline;
+        padding-right:20px;
+        text-transform:uppercase;
+
+    }
 }
 
-nav ul li{
-    color:white;
-    display:inline;
+.container_debut{
+    padding-top:100px;
+    padding-left:430px;
+
+}
+/* liens */
+header .container_debut #billetterie_lien{
+    background-color: black;
+    padding:5px 20px 5px 20px;
+    border-radius:5px;
 }
 
-nav img{
-    display:inline;
+header .container_debut #plus_d_infos_lien{
+    background-color:white;
+    color:black;
+    padding:5px 20px 5px 20px;
+    border-radius:5px;
 }

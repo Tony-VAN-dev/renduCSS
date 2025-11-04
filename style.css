@@ -8,3 +8,21 @@ header
     background-image: url("img/image-header.png");
 }
 
+main{
+    background-image:url("img/section-img.png")
+}
+
+nav{
+    width:auto;
+    height:100px;
+    display:inline;
+}
+
+nav ul li{
+    color:white;
+    display:inline;
+}
+
+nav img{
+    display:inline;
+}

@@ -1,74 +1,158 @@
-body
-{
+body {
     margin: 0px;
 }
 
-header
-{
+header {
     background-image: url("img/image-header.png");
-    background-size:cover;
-    background-repeat:no-repeat;
-    width:100vh;
-    padding:50px 50px 0px 50px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 600px;
+    padding: 50px 50px 0px 50px;
 
-    h1{
+    h1 {
+        color: white;
+        font-size: 40px;
+        font-family:'DM Sans';
+    }
+
+    h2 {
+        color: white;
+        font-family:'DM Sans'
+    }
+
+    .container_debut #billetterie_lien {
+        color:white;
+    }
+
+    .container_debut h2{
+        margin-bottom:30px;
+    }
+
+    .bouton{
+        padding: 5px 20px 5px 20px;
+        border-radius: 5px;
+        background-color:black;
+        color:white;
+        font-family:'DM Sans';
+
+    }
+
+    .boutonBlanc
+    {
+        background-color:white;
+        color:black;
+    }
+
+    
+
+    nav {
+
+        img {
+            width: 15%;
+        }
+
+    }
+
+
+
+    /* header NAV */
+
+
+
+
+    ul {
+        margin: 0px;
+        padding: 0px;
+        display: inline;
+        float: right;
+    }
+
+    ul li {
+        color: white;
+        display: inline;
+        padding-right: 20px;
+        text-transform: uppercase;
+        font-family:'Poppins';
+        font-size:18px;
+
+    }
+}
+
+ .black_background{
+                background-color:black;
+                width:auto;
+                color:white;
+                padding:50px 30px 50px 30px;
+                height:360px;
+
+                h2{
+                    margin:0px;
+                    padding-left:170px;
+                    width:800px;
+                    height:50px;
+                    font-size:18px;
+                    font-style:Regular;
+                    font-family:'DM Sans';
+
+                }
+                p{
+                    padding-left:170px;
+                    width:700px;
+                    height:300px;
+                    font-size:18px;
+                    font-family:'Poppins';
+                }
+            }
+
+.container_debut {
+    padding-top: 100px;
+    padding-left: 430px;
+
+}
+
+/* liens */
+header .container_debut #billetterie_lien {
+    background-color: black;
+    padding: 5px 20px 5px 20px;
+    border-radius: 5px;
+}
+
+header .container_debut #plus_d_infos_lien {
+    background-color: white;
+    color: black;
+    padding: 5px 20px 5px 20px;
+    border-radius: 5px;
+}
+
+#sectionImage {
+    background-image: url("img/section-img.png");
+    background-size:cover;
+    width:auto;
+    height:900px;
+}
+
+#lineUp {
+    background-color: black;
     color:white;
-    font-size:40px;
+    text-align:center;
+    
+    ul{
+        list-style-type: none;
+        li{
+            border-block: dashed 1px;
+            width:400px;
+            font-size:24px;
+            margin:auto;
+            font-family:'DM Sans';
+        }
     }
     h2{
-    color:white;
+        text-align:center;
+        margin-top:0px;
+        margin-left:auto;
+        font-family: 'DM Sans';
+        font-style:Bold;
+        font-size:36px;
     }
-    a{
-    color:white;
-}
-}
 
-main{
-    background-image:url("img/section-img.png")
-}
-
-/* NAV */
-
-
-
-nav {
-
-    img
-    {
-    width:15%;
-    }
-    ul
-    {
-        margin:0px;
-        padding:0px;
-        display:inline;
-        float:right;
-    }
-    ul li
-    {
-        color:white;
-        display:inline;
-        padding-right:20px;
-        text-transform:uppercase;
-
-    }
-}
-
-.container_debut{
-    padding-top:100px;
-    padding-left:430px;
-
-}
-/* liens */
-header .container_debut #billetterie_lien{
-    background-color: black;
-    padding:5px 20px 5px 20px;
-    border-radius:5px;
-}
-
-header .container_debut #plus_d_infos_lien{
-    background-color:white;
-    color:black;
-    padding:5px 20px 5px 20px;
-    border-radius:5px;
 }
